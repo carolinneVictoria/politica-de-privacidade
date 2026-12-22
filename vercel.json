@@ -1,0 +1,4 @@
+{
+  "rewrites": [{ "source": "/", "destination": "/politica-privacidade.html" }],
+  "cleanUrls": true
+}
